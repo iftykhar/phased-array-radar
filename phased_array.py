@@ -1,5 +1,9 @@
 #!/usr/bin/env python
 
+import utils.clients
+import utils.http_session
+import utils.transport
+import utils.session
 from scipy import hamming, fftpack
 import numpy as np
 import struct
